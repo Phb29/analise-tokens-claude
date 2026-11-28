@@ -1,0 +1,5 @@
+PySide6>=6.7       # janelas, gráficos e ícone na bandeja do Windows
+reportlab>=4.0     # geração do PDF
+keyring>=24.0      # guarda a senha do Gmail no Gerenciador de Credenciais do Windows
+numpy>=1.26        # só para o script opcional de música (video/musica_calma.py)
+pyinstaller>=6.0   # só para gerar o .exe

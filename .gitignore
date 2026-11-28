@@ -1,0 +1,20 @@
+# Saídas com dados pessoais (prompts, histórico)
+saida/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Build do .exe (PyInstaller)
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Áudio gerado pelo script de música
+video/*.wav
+video/*.mp3
